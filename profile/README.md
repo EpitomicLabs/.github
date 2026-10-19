@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="FaallAI" width="96" height="96">
+  <img src="logo.png" alt="FaallAI" width="120" height="120">
 </p>
 
 <h1 align="center">FaallAI</h1>
