@@ -1,24 +1,24 @@
 <p align="center">
-  <img src="logo.png" alt="FaallAI" width="120" height="120">
+  <img src="epitomic.svg" alt="Epitomic" width="100%">
 </p>
 
-<h1 align="center">FaallAI</h1>
+**Epitomic is an independent AI research and engineering lab working on video editing.**
+We study how editors find a story in hours of footage, choose what to keep, and cut it
+down to a few seconds without losing context.
 
-<p align="center">Applied AI products and research.</p>
+## What we build
 
----
+### [Adrie](https://github.com/EpitomicLabs/Adrie)
 
-We build practical AI products end to end: from research and prototypes to production
-systems that run reliably on real infrastructure.
+Our flagship product helps editors turn source material into vertical videos.
+Adrie traces a post back to its creator, gathers footage, and assembles a draft.
+In Studio, editors can review the sources, adjust the timing and framing, and
+render the final cut.
 
-**Focus**
+### [Editor Eye](https://github.com/EpitomicLabs/editor-eye)
 
-- Applied machine learning and multimodal AI
-- Media understanding and generation pipelines
-- Developer tooling and dependable backend systems
+A set of skills for AI agents that study how short videos are edited.
+Editor Eye lines up shots, speech, on-screen text, camera movement, and audio levels
+so an agent can explain why a particular shot works with a line of narration.
 
-**Principles**
-
-- Ship small, measurable improvements.
-- Test offline first; verify against the real world before release.
-- Keep security and privacy in the design, not bolted on.
+[Explore the video breakdown skill](https://github.com/EpitomicLabs/editor-eye/tree/main/skills/breaking-down-short-videos)
